@@ -8,6 +8,8 @@ from rich.pretty import pprint
 VAULT_PATH = pathlib.Path("/Users/kaleem/vault 2.0")
 BIN_PATH = pathlib.Path("./deleted_files/")
 
+os.makedirs(BIN_PATH, exist_ok=True)
+
 
 def move_file_to_bin(path):
     try:

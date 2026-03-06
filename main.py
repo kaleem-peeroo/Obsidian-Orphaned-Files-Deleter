@@ -4,6 +4,7 @@ import shutil
 
 from concurrent.futures import ThreadPoolExecutor
 from rich.pretty import pprint
+from rich import print
 
 VAULT_PATH = pathlib.Path("/Users/kaleem/vault 2.0")
 BIN_PATH = pathlib.Path("./deleted_files/")
@@ -40,3 +41,5 @@ pprint(f"Paths to Delete: {len(ls_paths_to_delete)}")
 
 with ThreadPoolExecutor() as executor:
     executor.map(move_file_to_bin, ls_paths_to_delete)
+
+pprint("Done moving files to bin.")
